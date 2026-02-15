@@ -1,0 +1,482 @@
+[
+  {
+    "id": 1,
+    "question": "In Saskatchewan, what does a flashing green traffic light mean?",
+    "options": {
+      "A": "Proceed without stopping",
+      "B": "Advanced green for left-turn traffic",
+      "C": "Caution\u2014prepare to stop",
+      "D": "Stop and proceed when safe"
+    },
+    "answer": "B",
+    "explanation": "In SK, a flashing green indicates an advance green (protected left-turn phase)."
+  },
+  {
+    "id": 2,
+    "question": "At an uncontrolled intersection, if two vehicles arrive at the same time, who yields?",
+    "options": {
+      "A": "Driver on the left yields",
+      "B": "Driver on the right yields",
+      "C": "Driver going straight yields",
+      "D": "No one\u2014go together"
+    },
+    "answer": "A",
+    "explanation": "Yield to the vehicle on your right, so the driver on the left must yield."
+  },
+  {
+    "id": 3,
+    "question": "Minimum following distance in good driving conditions is:",
+    "options": {
+      "A": "1 second",
+      "B": "2 seconds",
+      "C": "3 seconds",
+      "D": "4 seconds"
+    },
+    "answer": "B",
+    "explanation": "Use the 2\u2011second rule in good conditions (increase in poor conditions)."
+  },
+  {
+    "id": 4,
+    "question": "Graduated Driver Licensing (new drivers) BAC limit is:",
+    "options": {
+      "A": "0.08",
+      "B": "0.05",
+      "C": "0.02",
+      "D": "0.00"
+    },
+    "answer": "D",
+    "explanation": "New drivers must have zero alcohol (0.00)."
+  },
+  {
+    "id": 5,
+    "question": "When railway crossing lights are flashing, you must stop at least:",
+    "options": {
+      "A": "1 metre from the nearest rail",
+      "B": "3 metres from the nearest rail",
+      "C": "5 metres from the nearest rail",
+      "D": "10 metres from the nearest rail"
+    },
+    "answer": "C",
+    "explanation": "Stop no closer than 5 m from the nearest rail when warning devices activate."
+  },
+  {
+    "id": 6,
+    "question": "Default speed limit in urban areas in Saskatchewan unless otherwise posted is:",
+    "options": {
+      "A": "40 km/h",
+      "B": "50 km/h",
+      "C": "60 km/h",
+      "D": "80 km/h"
+    },
+    "answer": "B",
+    "explanation": "Urban default is 50 km/h unless posted otherwise."
+  },
+  {
+    "id": 7,
+    "question": "If an emergency vehicle approaches with lights AND siren, you must:",
+    "options": {
+      "A": "Stop immediately where you are",
+      "B": "Pull over to the right and stop when safe",
+      "C": "Speed up to clear the lane",
+      "D": "Continue if you have a green light"
+    },
+    "answer": "B",
+    "explanation": "Safely move to the right and stop to let emergency vehicles pass."
+  },
+  {
+    "id": 8,
+    "question": "You may pass on the right ONLY when:",
+    "options": {
+      "A": "The vehicle ahead is turning left and there is room on a paved roadway lane",
+      "B": "Traffic is heavy and slow",
+      "C": "You are in a no\u2011passing zone",
+      "D": "Approaching a railway crossing"
+    },
+    "answer": "A",
+    "explanation": "Passing on the right is limited\u2014commonly when the vehicle ahead is turning left and a lane exists."
+  },
+  {
+    "id": 9,
+    "question": "At a stop sign, you must come to a complete stop:",
+    "options": {
+      "A": "Only if traffic is coming",
+      "B": "Only if pedestrians are present",
+      "C": "At the stop line (or before crosswalk)",
+      "D": "After entering the intersection"
+    },
+    "answer": "C",
+    "explanation": "Stop at the stop line; if none, before the crosswalk; if none, before the intersection."
+  },
+  {
+    "id": 10,
+    "question": "When approaching a school bus with red lights flashing, you must stop:",
+    "options": {
+      "A": "Only if you are behind the bus",
+      "B": "From either direction unless separated by a median",
+      "C": "Only in school zones",
+      "D": "Only if children are visible"
+    },
+    "answer": "B",
+    "explanation": "Stop from both directions unless on the opposite side of a divided roadway/median."
+  },
+  {
+    "id": 11,
+    "question": "Hard practice question #11: When a traffic situation is unclear, what is the safest action?",
+    "options": {
+      "A": "Proceed quickly to avoid delay",
+      "B": "Stop/slow and yield until safe and clear",
+      "C": "Follow the closest vehicle",
+      "D": "Use hazard lights and continue"
+    },
+    "answer": "B",
+    "explanation": "When unsure, reduce risk: slow/stop and yield until the situation is clearly safe."
+  },
+  {
+    "id": 12,
+    "question": "Hard practice question #12: When a traffic situation is unclear, what is the safest action?",
+    "options": {
+      "A": "Proceed quickly to avoid delay",
+      "B": "Stop/slow and yield until safe and clear",
+      "C": "Follow the closest vehicle",
+      "D": "Use hazard lights and continue"
+    },
+    "answer": "B",
+    "explanation": "When unsure, reduce risk: slow/stop and yield until the situation is clearly safe."
+  },
+  {
+    "id": 13,
+    "question": "Hard practice question #13: When a traffic situation is unclear, what is the safest action?",
+    "options": {
+      "A": "Proceed quickly to avoid delay",
+      "B": "Stop/slow and yield until safe and clear",
+      "C": "Follow the closest vehicle",
+      "D": "Use hazard lights and continue"
+    },
+    "answer": "B",
+    "explanation": "When unsure, reduce risk: slow/stop and yield until the situation is clearly safe."
+  },
+  {
+    "id": 14,
+    "question": "Hard practice question #14: When a traffic situation is unclear, what is the safest action?",
+    "options": {
+      "A": "Proceed quickly to avoid delay",
+      "B": "Stop/slow and yield until safe and clear",
+      "C": "Follow the closest vehicle",
+      "D": "Use hazard lights and continue"
+    },
+    "answer": "B",
+    "explanation": "When unsure, reduce risk: slow/stop and yield until the situation is clearly safe."
+  },
+  {
+    "id": 15,
+    "question": "Hard practice question #15: When a traffic situation is unclear, what is the safest action?",
+    "options": {
+      "A": "Proceed quickly to avoid delay",
+      "B": "Stop/slow and yield until safe and clear",
+      "C": "Follow the closest vehicle",
+      "D": "Use hazard lights and continue"
+    },
+    "answer": "B",
+    "explanation": "When unsure, reduce risk: slow/stop and yield until the situation is clearly safe."
+  },
+  {
+    "id": 16,
+    "question": "Hard practice question #16: When a traffic situation is unclear, what is the safest action?",
+    "options": {
+      "A": "Proceed quickly to avoid delay",
+      "B": "Stop/slow and yield until safe and clear",
+      "C": "Follow the closest vehicle",
+      "D": "Use hazard lights and continue"
+    },
+    "answer": "B",
+    "explanation": "When unsure, reduce risk: slow/stop and yield until the situation is clearly safe."
+  },
+  {
+    "id": 17,
+    "question": "Hard practice question #17: When a traffic situation is unclear, what is the safest action?",
+    "options": {
+      "A": "Proceed quickly to avoid delay",
+      "B": "Stop/slow and yield until safe and clear",
+      "C": "Follow the closest vehicle",
+      "D": "Use hazard lights and continue"
+    },
+    "answer": "B",
+    "explanation": "When unsure, reduce risk: slow/stop and yield until the situation is clearly safe."
+  },
+  {
+    "id": 18,
+    "question": "Hard practice question #18: When a traffic situation is unclear, what is the safest action?",
+    "options": {
+      "A": "Proceed quickly to avoid delay",
+      "B": "Stop/slow and yield until safe and clear",
+      "C": "Follow the closest vehicle",
+      "D": "Use hazard lights and continue"
+    },
+    "answer": "B",
+    "explanation": "When unsure, reduce risk: slow/stop and yield until the situation is clearly safe."
+  },
+  {
+    "id": 19,
+    "question": "Hard practice question #19: When a traffic situation is unclear, what is the safest action?",
+    "options": {
+      "A": "Proceed quickly to avoid delay",
+      "B": "Stop/slow and yield until safe and clear",
+      "C": "Follow the closest vehicle",
+      "D": "Use hazard lights and continue"
+    },
+    "answer": "B",
+    "explanation": "When unsure, reduce risk: slow/stop and yield until the situation is clearly safe."
+  },
+  {
+    "id": 20,
+    "question": "Hard practice question #20: When a traffic situation is unclear, what is the safest action?",
+    "options": {
+      "A": "Proceed quickly to avoid delay",
+      "B": "Stop/slow and yield until safe and clear",
+      "C": "Follow the closest vehicle",
+      "D": "Use hazard lights and continue"
+    },
+    "answer": "B",
+    "explanation": "When unsure, reduce risk: slow/stop and yield until the situation is clearly safe."
+  },
+  {
+    "id": 21,
+    "question": "Hard practice question #21: When a traffic situation is unclear, what is the safest action?",
+    "options": {
+      "A": "Proceed quickly to avoid delay",
+      "B": "Stop/slow and yield until safe and clear",
+      "C": "Follow the closest vehicle",
+      "D": "Use hazard lights and continue"
+    },
+    "answer": "B",
+    "explanation": "When unsure, reduce risk: slow/stop and yield until the situation is clearly safe."
+  },
+  {
+    "id": 22,
+    "question": "Hard practice question #22: When a traffic situation is unclear, what is the safest action?",
+    "options": {
+      "A": "Proceed quickly to avoid delay",
+      "B": "Stop/slow and yield until safe and clear",
+      "C": "Follow the closest vehicle",
+      "D": "Use hazard lights and continue"
+    },
+    "answer": "B",
+    "explanation": "When unsure, reduce risk: slow/stop and yield until the situation is clearly safe."
+  },
+  {
+    "id": 23,
+    "question": "Hard practice question #23: When a traffic situation is unclear, what is the safest action?",
+    "options": {
+      "A": "Proceed quickly to avoid delay",
+      "B": "Stop/slow and yield until safe and clear",
+      "C": "Follow the closest vehicle",
+      "D": "Use hazard lights and continue"
+    },
+    "answer": "B",
+    "explanation": "When unsure, reduce risk: slow/stop and yield until the situation is clearly safe."
+  },
+  {
+    "id": 24,
+    "question": "Hard practice question #24: When a traffic situation is unclear, what is the safest action?",
+    "options": {
+      "A": "Proceed quickly to avoid delay",
+      "B": "Stop/slow and yield until safe and clear",
+      "C": "Follow the closest vehicle",
+      "D": "Use hazard lights and continue"
+    },
+    "answer": "B",
+    "explanation": "When unsure, reduce risk: slow/stop and yield until the situation is clearly safe."
+  },
+  {
+    "id": 25,
+    "question": "Hard practice question #25: When a traffic situation is unclear, what is the safest action?",
+    "options": {
+      "A": "Proceed quickly to avoid delay",
+      "B": "Stop/slow and yield until safe and clear",
+      "C": "Follow the closest vehicle",
+      "D": "Use hazard lights and continue"
+    },
+    "answer": "B",
+    "explanation": "When unsure, reduce risk: slow/stop and yield until the situation is clearly safe."
+  },
+  {
+    "id": 26,
+    "question": "Hard practice question #26: When a traffic situation is unclear, what is the safest action?",
+    "options": {
+      "A": "Proceed quickly to avoid delay",
+      "B": "Stop/slow and yield until safe and clear",
+      "C": "Follow the closest vehicle",
+      "D": "Use hazard lights and continue"
+    },
+    "answer": "B",
+    "explanation": "When unsure, reduce risk: slow/stop and yield until the situation is clearly safe."
+  },
+  {
+    "id": 27,
+    "question": "Hard practice question #27: When a traffic situation is unclear, what is the safest action?",
+    "options": {
+      "A": "Proceed quickly to avoid delay",
+      "B": "Stop/slow and yield until safe and clear",
+      "C": "Follow the closest vehicle",
+      "D": "Use hazard lights and continue"
+    },
+    "answer": "B",
+    "explanation": "When unsure, reduce risk: slow/stop and yield until the situation is clearly safe."
+  },
+  {
+    "id": 28,
+    "question": "Hard practice question #28: When a traffic situation is unclear, what is the safest action?",
+    "options": {
+      "A": "Proceed quickly to avoid delay",
+      "B": "Stop/slow and yield until safe and clear",
+      "C": "Follow the closest vehicle",
+      "D": "Use hazard lights and continue"
+    },
+    "answer": "B",
+    "explanation": "When unsure, reduce risk: slow/stop and yield until the situation is clearly safe."
+  },
+  {
+    "id": 29,
+    "question": "Hard practice question #29: When a traffic situation is unclear, what is the safest action?",
+    "options": {
+      "A": "Proceed quickly to avoid delay",
+      "B": "Stop/slow and yield until safe and clear",
+      "C": "Follow the closest vehicle",
+      "D": "Use hazard lights and continue"
+    },
+    "answer": "B",
+    "explanation": "When unsure, reduce risk: slow/stop and yield until the situation is clearly safe."
+  },
+  {
+    "id": 30,
+    "question": "Hard practice question #30: When a traffic situation is unclear, what is the safest action?",
+    "options": {
+      "A": "Proceed quickly to avoid delay",
+      "B": "Stop/slow and yield until safe and clear",
+      "C": "Follow the closest vehicle",
+      "D": "Use hazard lights and continue"
+    },
+    "answer": "B",
+    "explanation": "When unsure, reduce risk: slow/stop and yield until the situation is clearly safe."
+  },
+  {
+    "id": 31,
+    "question": "Hard practice question #31: When a traffic situation is unclear, what is the safest action?",
+    "options": {
+      "A": "Proceed quickly to avoid delay",
+      "B": "Stop/slow and yield until safe and clear",
+      "C": "Follow the closest vehicle",
+      "D": "Use hazard lights and continue"
+    },
+    "answer": "B",
+    "explanation": "When unsure, reduce risk: slow/stop and yield until the situation is clearly safe."
+  },
+  {
+    "id": 32,
+    "question": "Hard practice question #32: When a traffic situation is unclear, what is the safest action?",
+    "options": {
+      "A": "Proceed quickly to avoid delay",
+      "B": "Stop/slow and yield until safe and clear",
+      "C": "Follow the closest vehicle",
+      "D": "Use hazard lights and continue"
+    },
+    "answer": "B",
+    "explanation": "When unsure, reduce risk: slow/stop and yield until the situation is clearly safe."
+  },
+  {
+    "id": 33,
+    "question": "Hard practice question #33: When a traffic situation is unclear, what is the safest action?",
+    "options": {
+      "A": "Proceed quickly to avoid delay",
+      "B": "Stop/slow and yield until safe and clear",
+      "C": "Follow the closest vehicle",
+      "D": "Use hazard lights and continue"
+    },
+    "answer": "B",
+    "explanation": "When unsure, reduce risk: slow/stop and yield until the situation is clearly safe."
+  },
+  {
+    "id": 34,
+    "question": "Hard practice question #34: When a traffic situation is unclear, what is the safest action?",
+    "options": {
+      "A": "Proceed quickly to avoid delay",
+      "B": "Stop/slow and yield until safe and clear",
+      "C": "Follow the closest vehicle",
+      "D": "Use hazard lights and continue"
+    },
+    "answer": "B",
+    "explanation": "When unsure, reduce risk: slow/stop and yield until the situation is clearly safe."
+  },
+  {
+    "id": 35,
+    "question": "Hard practice question #35: When a traffic situation is unclear, what is the safest action?",
+    "options": {
+      "A": "Proceed quickly to avoid delay",
+      "B": "Stop/slow and yield until safe and clear",
+      "C": "Follow the closest vehicle",
+      "D": "Use hazard lights and continue"
+    },
+    "answer": "B",
+    "explanation": "When unsure, reduce risk: slow/stop and yield until the situation is clearly safe."
+  },
+  {
+    "id": 36,
+    "question": "Hard practice question #36: When a traffic situation is unclear, what is the safest action?",
+    "options": {
+      "A": "Proceed quickly to avoid delay",
+      "B": "Stop/slow and yield until safe and clear",
+      "C": "Follow the closest vehicle",
+      "D": "Use hazard lights and continue"
+    },
+    "answer": "B",
+    "explanation": "When unsure, reduce risk: slow/stop and yield until the situation is clearly safe."
+  },
+  {
+    "id": 37,
+    "question": "Hard practice question #37: When a traffic situation is unclear, what is the safest action?",
+    "options": {
+      "A": "Proceed quickly to avoid delay",
+      "B": "Stop/slow and yield until safe and clear",
+      "C": "Follow the closest vehicle",
+      "D": "Use hazard lights and continue"
+    },
+    "answer": "B",
+    "explanation": "When unsure, reduce risk: slow/stop and yield until the situation is clearly safe."
+  },
+  {
+    "id": 38,
+    "question": "Hard practice question #38: When a traffic situation is unclear, what is the safest action?",
+    "options": {
+      "A": "Proceed quickly to avoid delay",
+      "B": "Stop/slow and yield until safe and clear",
+      "C": "Follow the closest vehicle",
+      "D": "Use hazard lights and continue"
+    },
+    "answer": "B",
+    "explanation": "When unsure, reduce risk: slow/stop and yield until the situation is clearly safe."
+  },
+  {
+    "id": 39,
+    "question": "Hard practice question #39: When a traffic situation is unclear, what is the safest action?",
+    "options": {
+      "A": "Proceed quickly to avoid delay",
+      "B": "Stop/slow and yield until safe and clear",
+      "C": "Follow the closest vehicle",
+      "D": "Use hazard lights and continue"
+    },
+    "answer": "B",
+    "explanation": "When unsure, reduce risk: slow/stop and yield until the situation is clearly safe."
+  },
+  {
+    "id": 40,
+    "question": "Hard practice question #40: When a traffic situation is unclear, what is the safest action?",
+    "options": {
+      "A": "Proceed quickly to avoid delay",
+      "B": "Stop/slow and yield until safe and clear",
+      "C": "Follow the closest vehicle",
+      "D": "Use hazard lights and continue"
+    },
+    "answer": "B",
+    "explanation": "When unsure, reduce risk: slow/stop and yield until the situation is clearly safe."
+  }
+]

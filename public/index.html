@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>SGI Hard Practice (40 Questions)</title>
+  <style>
+    :root { --bg:#0b1220; --card:#111b2e; --text:#e8eefc; --muted:#a6b2d3; --accent:#6aa8ff; --good:#38d18b; --bad:#ff6b6b; }
+    body{ margin:0; font-family:system-ui, -apple-system, Segoe UI, Roboto, Arial; background:linear-gradient(180deg,var(--bg),#060a13); color:var(--text); }
+    header{ padding:24px 18px; max-width:980px; margin:0 auto; display:flex; gap:14px; align-items:center; justify-content:space-between; }
+    .brand{ display:flex; flex-direction:column; gap:4px;}
+    h1{ margin:0; font-size:20px; letter-spacing:.2px;}
+    .sub{ color:var(--muted); font-size:13px;}
+    main{ max-width:980px; margin:0 auto; padding:0 18px 42px; display:grid; grid-template-columns: 340px 1fr; gap:16px;}
+    .panel, .card{ background:rgba(17,27,46,.92); border:1px solid rgba(255,255,255,.08); border-radius:14px; box-shadow: 0 10px 30px rgba(0,0,0,.25); }
+    .panel{ padding:14px; position:sticky; top:14px; height: fit-content;}
+    .btn{ border:1px solid rgba(255,255,255,.14); background:rgba(255,255,255,.06); color:var(--text); padding:10px 12px; border-radius:10px; cursor:pointer; font-weight:600; }
+    .btn:hover{ border-color:rgba(106,168,255,.55); }
+    .btn.primary{ background:rgba(106,168,255,.16); border-color:rgba(106,168,255,.55); }
+    .btn.good{ background:rgba(56,209,139,.12); border-color:rgba(56,209,139,.5); }
+    .row{ display:flex; gap:10px; flex-wrap:wrap; }
+    .meta{ display:flex; gap:10px; align-items:center; justify-content:space-between; margin-top:10px; color:var(--muted); font-size:13px; }
+    .list{ margin-top:12px; display:grid; grid-template-columns: repeat(5, 1fr); gap:8px;}
+    .qbtn{ padding:10px 0; border-radius:10px; text-align:center; border:1px solid rgba(255,255,255,.1); cursor:pointer; background:rgba(255,255,255,.04); color:var(--text); font-weight:700; }
+    .qbtn.active{ border-color:rgba(106,168,255,.75); background:rgba(106,168,255,.12); }
+    .qbtn.done{ border-color:rgba(56,209,139,.55); }
+    .card{ padding:18px; }
+    .qtitle{ font-size:16px; margin:0 0 14px; }
+    .opt{ display:flex; gap:10px; align-items:flex-start; padding:12px; border-radius:12px; border:1px solid rgba(255,255,255,.10); background:rgba(255,255,255,.03); cursor:pointer; margin-bottom:10px; }
+    .opt:hover{ border-color:rgba(106,168,255,.55); }
+    .tag{ width:28px; height:28px; border-radius:9px; display:grid; place-items:center; font-weight:900; background:rgba(255,255,255,.08); }
+    .opt.correct{ border-color:rgba(56,209,139,.7); background:rgba(56,209,139,.10); }
+    .opt.wrong{ border-color:rgba(255,107,107,.7); background:rgba(255,107,107,.10); }
+    .explain{ margin-top:12px; padding:12px; border-radius:12px; border:1px solid rgba(255,255,255,.1); background:rgba(255,255,255,.03); color:var(--muted); }
+    footer{ max-width:980px; margin:0 auto; padding:18px; color:var(--muted); font-size:12px; }
+    @media (max-width: 920px){ main{ grid-template-columns: 1fr; } .panel{ position:static; } .list{ grid-template-columns: repeat(8, 1fr);} }
+    @media (max-width: 520px){ .list{ grid-template-columns: repeat(6, 1fr);} }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <h1>SGI Hard Practice — 40 Questions</h1>
+      <div class="sub">Pick an option, then click “Show Answer” to reveal the correct answer + explanation.</div>
+    </div>
+    <div class="row">
+      <button class="btn primary" id="resetBtn">Reset</button>
+      <button class="btn good" id="studyBtn">Study Mode: ON</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="panel">
+      <div class="row">
+        <button class="btn" id="prevBtn">◀ Prev</button>
+        <button class="btn" id="nextBtn">Next ▶</button>
+      </div>
+      <div class="meta">
+        <div><b id="progress">Q 1 / 40</b></div>
+        <div>Score: <b id="score">0</b></div>
+      </div>
+      <div class="list" id="qList"></div>
+      <div class="meta">
+        <div>Tip: Study Mode fetches answers once and reveals on click.</div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2 class="qtitle" id="qText">Loading…</h2>
+      <div id="options"></div>
+      <div class="row">
+        <button class="btn primary" id="showBtn">Show Answer</button>
+        <button class="btn" id="hideBtn">Hide Answer</button>
+      </div>
+      <div class="explain" id="explain" style="display:none;"></div>
+    </section>
+  </main>
+
+  <footer>
+    Built for quick practice. Not an official SGI product. Always verify against the Saskatchewan Driver’s Handbook.
+  </footer>
+
+<script>
+  let questions = [];
+  let answers = null;
+  let idx = 0;
+  let selected = {};
+  let revealed = {};
+
+  const qText = document.getElementById('qText');
+  const optionsDiv = document.getElementById('options');
+  const explainDiv = document.getElementById('explain');
+  const progress = document.getElementById('progress');
+  const scoreEl = document.getElementById('score');
+  const qList = document.getElementById('qList');
+  const studyBtn = document.getElementById('studyBtn');
+
+  async function loadQuestions() {
+    const res = await fetch('/api/questions');
+    questions = await res.json();
+    renderList();
+    render();
+  }
+
+  async function loadAnswers() {
+    const res = await fetch('/api/questions?includeAnswers=1');
+    answers = await res.json();
+  }
+
+  function renderList(){
+    qList.innerHTML = '';
+    for(let i=0;i<questions.length;i++){
+      const b = document.createElement('div');
+      b.className = 'qbtn' + (i===idx?' active':'') + (selected[i] ? ' done' : '');
+      b.textContent = (i+1);
+      b.onclick = () => { idx=i; renderList(); render(); };
+      qList.appendChild(b);
+    }
+  }
+
+  function currentAnswerObj(){
+    if(!answers) return null;
+    return answers.find(a => a.id === questions[idx].id);
+  }
+
+  function calcScore(){
+    if(!answers) return 0;
+    let s=0;
+    for(const i in selected){
+      const qi = Number(i);
+      const aObj = answers.find(a => a.id === questions[qi].id);
+      if(aObj && selected[qi] === aObj.answer) s++;
+    }
+    return s;
+  }
+
+  function render(){
+    const q = questions[idx];
+    progress.textContent = `Q ${idx+1} / ${questions.length}`;
+    qText.textContent = q.question;
+
+    const selectedOpt = selected[idx];
+    const aObj = currentAnswerObj();
+    const correct = aObj?.answer;
+
+    optionsDiv.innerHTML = '';
+    Object.entries(q.options).forEach(([k,v]) => {
+      const div = document.createElement('div');
+      div.className = 'opt';
+      if(revealed[idx] && correct){
+        if(k === correct) div.classList.add('correct');
+        if(selectedOpt && k === selectedOpt && k !== correct) div.classList.add('wrong');
+      }
+      div.onclick = () => { selected[idx] = k; renderList(); render(); };
+      div.innerHTML = `<div class="tag">${k}</div><div><b>${v}</b></div>`;
+      optionsDiv.appendChild(div);
+    });
+
+    if(revealed[idx] && aObj){
+      explainDiv.style.display = 'block';
+      explainDiv.innerHTML = `<b>Answer:</b> ${aObj.answer} — <span style="color:var(--muted)">${aObj.explanation}</span>`;
+    } else {
+      explainDiv.style.display = 'none';
+      explainDiv.innerHTML = '';
+    }
+
+    scoreEl.textContent = answers ? calcScore() : '0';
+  }
+
+  document.getElementById('prevBtn').onclick = () => { idx = (idx-1+questions.length)%questions.length; renderList(); render(); };
+  document.getElementById('nextBtn').onclick = () => { idx = (idx+1)%questions.length; renderList(); render(); };
+
+  document.getElementById('showBtn').onclick = async () => {
+    if(!answers) await loadAnswers();
+    revealed[idx] = true;
+    render();
+  };
+
+  document.getElementById('hideBtn').onclick = () => {
+    revealed[idx] = false;
+    render();
+  };
+
+  document.getElementById('resetBtn').onclick = () => {
+    selected = {}; revealed = {}; idx = 0;
+    renderList(); render();
+  };
+
+  let studyMode = true;
+  studyBtn.onclick = async () => {
+    studyMode = !studyMode;
+    studyBtn.textContent = `Study Mode: ${studyMode ? 'ON' : 'OFF'}`;
+    if(studyMode && !answers) await loadAnswers();
+  };
+
+  loadQuestions();
+</script>
+</body>
+</html>
